@@ -5,6 +5,7 @@ Maintainer: Baurzhan Ismagulov <ibr@radix50.net>
 Build-Depends: debhelper-compat (= 12), libhello-dev, docbook-to-man
 Standards-Version: 3.9.5
 Homepage: https://github.com/ilbers/hello
+Rules-Requires-Root: no
 
 Package: hello-isar
 Architecture: any
